@@ -64,9 +64,7 @@ This project demonstrates:
 
 
 
-1\. Save the file
-
-Save the Java file
+1\. Save the Java file
 
 
 
